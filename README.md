@@ -51,7 +51,7 @@ Tasks get execution turns in order. After one turn, the scheduler moves to the n
 ### Compile
 
 ```bash
-g++ main.cpp -o taskmanager
+g++ Round_Robin_Management.cpp -o Round_Robin_Management
 ```
 
 ### Execute
@@ -59,13 +59,13 @@ g++ main.cpp -o taskmanager
 On Linux or macOS:
 
 ```bash
-./taskmanager
+./Round_Robin_Management
 ```
 
 On Windows:
 
 ```bash
-taskmanager.exe
+.\Round_Robin_Management.exe
 ```
 
 ## Limitations
