@@ -156,9 +156,8 @@ int main(){
         cout << "2. Display Tasks\n";
         cout << "3. Execute Next Task\n";
         cout << "4. Run Round Robin\n";
-        cout << "5. Delete Task\n";
-        cout << "6. Show Total Tasks\n";
-        cout << "7. Exit\n";
+        cout << "5. Show Total Tasks\n";
+        cout << "6. Exit\n";
         cout << "Enter your choice: ";
         cin >> choice;
 
